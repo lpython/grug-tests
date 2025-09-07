@@ -1,0 +1,35 @@
+{
+  "errors": [],
+  "metadata": {
+    "calls_helper_functions": false,
+    "functions_called": [],
+    "max_scope_depth": 0,
+    "total_statements": 0,
+    "total_variables": 0
+  },
+  "success": true,
+  "symbol_table": {
+    "game_functions": {},
+    "global_variables": {},
+    "helper_functions": {},
+    "memory_stats": {
+      "global_variable_count": 0,
+      "globals_bytes": 0,
+      "local_variable_count": 0,
+      "max_stack_frame_bytes": 0,
+      "stack_frame_bytes": 0
+    },
+    "scope_depth": 0
+  },
+  "typed_ast": {
+    "global_statements": [
+      {
+        "arguments": null,
+        "name": "on_a",
+        "return_type": null,
+        "statements": [],
+        "type": "GlobalOnFn"
+      }
+    ]
+  }
+}
