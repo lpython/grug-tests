@@ -1,0 +1,14 @@
+{	
+    "entities": {},
+	"game_functions": {
+        "initialize_bool": {
+			"description": "foo",
+			"arguments": [
+				{
+					"name": "x",
+					"type": "bool"
+				}
+			]
+		}
+	}
+}

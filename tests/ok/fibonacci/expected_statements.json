@@ -1,0 +1,583 @@
+{
+    "success": true,
+    "errors": [],
+    "typed_ast": {
+        "global_statements": [
+            {
+                "type": "GlobalOnFn",
+                "name": "on_a",
+                "arguments": null,
+                "return_type": null,
+                "statements": [
+                    {
+                        "type": "VariableStatement",
+                        "name": "x",
+                        "variable_type": "i32",
+                        "value_type": {
+                            "type": "I32"
+                        },
+                        "is_declaration": true
+                    },
+                    {
+                        "type": "CallStatement",
+                        "name": "initialize",
+                        "argument_count": 1,
+                        "arguments": [
+                            {
+                                "type": "I32"
+                            }
+                        ],
+                        "return_type": {
+                            "type": "Void"
+                        }
+                    }
+                ]
+            },
+            {
+                "type": "GlobalEmptyLine"
+            },
+            {
+                "type": "GlobalHelperFn",
+                "name": "helper_fib",
+                "arguments": [
+                    {
+                        "name": "n",
+                        "arg_type": {
+                            "type": "I32"
+                        }
+                    }
+                ],
+                "return_type": {
+                    "type": "I32"
+                },
+                "statements": [
+                    {
+                        "type": "IfStatement",
+                        "condition_type": {
+                            "type": "Bool"
+                        },
+                        "has_if_branch": true,
+                        "has_else_branch": false
+                    },
+                    {
+                        "type": "ReturnStatement",
+                        "return_type": {
+                            "type": "I32"
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "symbol_table": [
+        {
+            "global_variables": {},
+            "helper_functions": {
+                "helper_fib": {
+                    "name": "helper_fib",
+                    "arguments": [
+                        {
+                            "name": "n",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                }
+            },
+            "game_functions": {
+                "magic": {
+                    "name": "magic",
+                    "arguments": [],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                },
+                "on_a": {
+                    "name": "on_a",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "initialize_bool": {
+                    "name": "initialize_bool",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "Bool"
+                            },
+                            "type_name": "bool",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "initialize": {
+                    "name": "initialize",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "nothing": {
+                    "name": "nothing",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                }
+            },
+            "scope_depth": 1,
+            "local_variables": {
+                "x": {
+                    "name": "x",
+                    "var_type": {
+                        "type": "I32"
+                    },
+                    "type_name": "i32",
+                    "offset": 0,
+                    "is_global": false,
+                    "is_reachable": true,
+                    "scope_depth": 1,
+                    "is_parameter": false,
+                    "declaration_order": 0
+                }
+            },
+            "memory_stats": {
+                "globals_bytes": 0,
+                "stack_frame_bytes": 4,
+                "max_stack_frame_bytes": 4,
+                "global_variable_count": 0,
+                "local_variable_count": 1
+            }
+        },
+        {
+            "global_variables": {},
+            "helper_functions": {
+                "helper_fib": {
+                    "name": "helper_fib",
+                    "arguments": [
+                        {
+                            "name": "n",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                }
+            },
+            "game_functions": {
+                "initialize_bool": {
+                    "name": "initialize_bool",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "Bool"
+                            },
+                            "type_name": "bool",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "initialize": {
+                    "name": "initialize",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "nothing": {
+                    "name": "nothing",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "magic": {
+                    "name": "magic",
+                    "arguments": [],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                },
+                "on_a": {
+                    "name": "on_a",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                }
+            },
+            "scope_depth": 1,
+            "local_variables": {
+                "x": {
+                    "name": "x",
+                    "var_type": {
+                        "type": "I32"
+                    },
+                    "type_name": "i32",
+                    "offset": 0,
+                    "is_global": false,
+                    "is_reachable": true,
+                    "scope_depth": 1,
+                    "is_parameter": false,
+                    "declaration_order": 0
+                }
+            },
+            "memory_stats": {
+                "globals_bytes": 0,
+                "stack_frame_bytes": 4,
+                "max_stack_frame_bytes": 4,
+                "global_variable_count": 0,
+                "local_variable_count": 1
+            }
+        },
+        {
+            "global_variables": {},
+            "helper_functions": {
+                "helper_fib": {
+                    "name": "helper_fib",
+                    "arguments": [
+                        {
+                            "name": "n",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                }
+            },
+            "game_functions": {
+                "magic": {
+                    "name": "magic",
+                    "arguments": [],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                },
+                "nothing": {
+                    "name": "nothing",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "on_a": {
+                    "name": "on_a",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "initialize_bool": {
+                    "name": "initialize_bool",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "Bool"
+                            },
+                            "type_name": "bool",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "initialize": {
+                    "name": "initialize",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                }
+            },
+            "scope_depth": 2,
+            "local_variables": {
+                "n": {
+                    "name": "n",
+                    "var_type": {
+                        "type": "I32"
+                    },
+                    "type_name": "i32",
+                    "offset": 0,
+                    "is_global": false,
+                    "is_reachable": true,
+                    "scope_depth": 1,
+                    "is_parameter": true,
+                    "declaration_order": 1
+                }
+            },
+            "memory_stats": {
+                "globals_bytes": 0,
+                "stack_frame_bytes": 4,
+                "max_stack_frame_bytes": 4,
+                "global_variable_count": 0,
+                "local_variable_count": 1
+            }
+        },
+        {
+            "global_variables": {},
+            "helper_functions": {
+                "helper_fib": {
+                    "name": "helper_fib",
+                    "arguments": [
+                        {
+                            "name": "n",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                }
+            },
+            "game_functions": {
+                "nothing": {
+                    "name": "nothing",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "magic": {
+                    "name": "magic",
+                    "arguments": [],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                },
+                "on_a": {
+                    "name": "on_a",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "initialize_bool": {
+                    "name": "initialize_bool",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "Bool"
+                            },
+                            "type_name": "bool",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "initialize": {
+                    "name": "initialize",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                }
+            },
+            "scope_depth": 1,
+            "local_variables": {
+                "n": {
+                    "name": "n",
+                    "var_type": {
+                        "type": "I32"
+                    },
+                    "type_name": "i32",
+                    "offset": 0,
+                    "is_global": false,
+                    "is_reachable": true,
+                    "scope_depth": 1,
+                    "is_parameter": true,
+                    "declaration_order": 1
+                }
+            },
+            "memory_stats": {
+                "globals_bytes": 0,
+                "stack_frame_bytes": 4,
+                "max_stack_frame_bytes": 4,
+                "global_variable_count": 0,
+                "local_variable_count": 1
+            }
+        },
+        {
+            "global_variables": {},
+            "helper_functions": {
+                "helper_fib": {
+                    "name": "helper_fib",
+                    "arguments": [
+                        {
+                            "name": "n",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                }
+            },
+            "game_functions": {
+                "nothing": {
+                    "name": "nothing",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "on_a": {
+                    "name": "on_a",
+                    "arguments": [],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "magic": {
+                    "name": "magic",
+                    "arguments": [],
+                    "return_type": {
+                        "type": "I32"
+                    },
+                    "return_type_name": "i32"
+                },
+                "initialize_bool": {
+                    "name": "initialize_bool",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "Bool"
+                            },
+                            "type_name": "bool",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                },
+                "initialize": {
+                    "name": "initialize",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "arg_type": {
+                                "type": "I32"
+                            },
+                            "type_name": "i32",
+                            "resource_extension": null,
+                            "entity_type": null
+                        }
+                    ],
+                    "return_type": null,
+                    "return_type_name": null
+                }
+            },
+            "scope_depth": 1,
+            "local_variables": {
+                "n": {
+                    "name": "n",
+                    "var_type": {
+                        "type": "I32"
+                    },
+                    "type_name": "i32",
+                    "offset": 0,
+                    "is_global": false,
+                    "is_reachable": true,
+                    "scope_depth": 1,
+                    "is_parameter": true,
+                    "declaration_order": 1
+                }
+            },
+            "memory_stats": {
+                "globals_bytes": 0,
+                "stack_frame_bytes": 4,
+                "max_stack_frame_bytes": 4,
+                "global_variable_count": 0,
+                "local_variable_count": 1
+            }
+        }
+    ],
+    "metadata": {
+        "functions_called": [
+            "initialize"
+        ],
+        "max_scope_depth": 0,
+        "calls_helper_functions": false,
+        "total_variables": 0,
+        "total_statements": 4
+    }
+}

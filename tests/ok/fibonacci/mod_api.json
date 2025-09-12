@@ -1,0 +1,30 @@
+{	
+    "entities": {},
+	"game_functions": {
+		"nothing": {
+			"description": "foo"
+		},
+		"magic": {
+			"description": "foo",
+			"return_type": "i32"
+		},
+		"initialize": {
+			"description": "foo",
+			"arguments": [
+				{
+					"name": "x",
+					"type": "i32"
+				}
+			]
+		},
+        "initialize_bool": {
+			"description": "foo",
+			"arguments": [
+				{
+					"name": "x",
+					"type": "bool"
+				}
+			]
+		}
+	}
+}

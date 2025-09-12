@@ -1,4 +1,5 @@
 on_a() {
+    x : i32 = 1
     initialize(helper_fib(10))
 }
 

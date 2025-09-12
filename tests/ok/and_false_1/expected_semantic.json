@@ -1,35 +1,70 @@
 {
-  "errors": [],
-  "metadata": {
-    "calls_helper_functions": false,
-    "functions_called": [],
-    "max_scope_depth": 0,
-    "total_statements": 0,
-    "total_variables": 0
-  },
   "success": true,
-  "symbol_table": {
-    "game_functions": {},
-    "global_variables": {},
-    "helper_functions": {},
-    "memory_stats": {
-      "global_variable_count": 0,
-      "globals_bytes": 0,
-      "local_variable_count": 0,
-      "max_stack_frame_bytes": 0,
-      "stack_frame_bytes": 0
-    },
-    "scope_depth": 0
-  },
+  "errors": [],
   "typed_ast": {
     "global_statements": [
       {
-        "arguments": null,
+        "type": "GlobalOnFn",
         "name": "on_a",
+        "arguments": null,
         "return_type": null,
-        "statements": [],
-        "type": "GlobalOnFn"
+        "statements": [
+          {
+            "type": "CallStatement",
+            "name": "initialize_bool",
+            "argument_count": 1,
+            "return_type": {
+              "type": "Void"
+            }
+          }
+        ]
       }
     ]
+  },
+  "symbol_table": {
+    "global_variables": {},
+    "helper_functions": {},
+    "game_functions": {
+      "on_a": {
+        "name": "on_a",
+        "arguments": [],
+        "return_type": null,
+        "return_type_name": null
+      },
+      "initialize_bool": {
+        "name": "initialize_bool",
+        "arguments": [
+          {
+            "name": "x",
+            "arg_type": {
+              "type": "Bool"
+            },
+            "type_name": "bool",
+            "resource_extension": null,
+            "entity_type": null
+          }
+        ],
+        "return_type": null,
+        "return_type_name": null
+      }
+    },
+    "scope_depth": 0,
+    "local_variables": {},
+    "memory_stats": {
+      "globals_bytes": 0,
+      "stack_frame_bytes": 0,
+      "max_stack_frame_bytes": 0,
+      "global_variable_count": 0,
+      "local_variable_count": 0
+    }
+  },
+  "metadata": {
+    "functions_called": [
+      "initialize_bool"
+    ],
+    "max_scope_depth": 0,
+    "calls_helper_functions": false,
+    "total_variables": 0,
+    "total_statements": 1
   }
 }
